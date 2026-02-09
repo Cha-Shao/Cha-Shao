@@ -13,9 +13,6 @@
 - 🌱 I’m currently learning `React`
 - 📫 How to contact me: yrchashao@outlook.com | yrchashao@foxmail.com
 - 😄 Nickname: Cha_Shao
-- ❤️ Hobbies: Minecraft, Rainbow Six **Siege**, Kart
-- 👍 I Am: Full Stack Developer, Pixel artist, Modeler
-- ☁️ Dream: Ski, Parachuting
 
 # Tech tree
 
